@@ -9,5 +9,36 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-093925-BD9F-PrimePartMultiplicityInElementarySymmetricPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9c1cfd250c2bda3b97166bf1fbad58e148006e79d0f4e8cad08f733514b0f799",
+      "source": {
+        "revision": "d1311ea2fa74e436b3394bb7a3d323250cb0a969",
+        "path": "README.md",
+        "sha256": "0cdbf2e2ab57e5102a5821d021fd300c642de1c7f3695c5a52368bc368f6ec77",
+        "authors": [
+          "Cristina Ballantine",
+          "George Beck",
+          "Mircea Merca",
+          "Bruce E. Sagan"
+        ],
+        "locator": "Section Five, Conjecture Eighteen, sixth identity",
+        "prior_credit": "Ballantine, Beck, Merca, and Sagan posed the identity in the third arXiv version of Elementary symmetric partitions."
+      },
+      "reading": {
+        "en": {
+          "statement": "Under the assumptions below, the following equality holds.\n\n$$\\Delta^{k-1}\\!\\left(j\\mapsto m_p(\\mathrm{ImP}_k(j))\\right)(n)=m_p(\\mathcal{P}(n)).$$",
+          "title": "Forward differences of part multiplicities for one and primes in elementary symmetric partitions",
+          "value": "This equality relates a forward difference of part counts in a set image to ordinary partition multiplicities. A direct counting proof recovers the preimages that contribute to the count and applies Pascal’s identity to successive forward differences."
+        },
+        "zh": {
+          "statement": "在下述假设下，成立以下等式。\n\n$$\\Delta^{k-1}\\!\\left(j\\mapsto m_p(\\mathrm{ImP}_k(j))\\right)(n)=m_p(\\mathcal{P}(n)).$$",
+          "title": "初等对称分拆中一与素数部件重数的前向差分",
+          "value": "这个等式将像集合中部件重数的前向差分与普通分拆中的部件重数联系起来。直接计数证明可先恢复对计数有贡献的原像，再用帕斯卡恒等式逐次计算前向差分。"
+        }
+      }
+    }
+  }
 }
